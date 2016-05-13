@@ -15,7 +15,7 @@ MUST PROGRAM FPGA Initially with all DIP Switches DOWN
 
 
 Steps taken:
-#1) Open original rtl tutorial design from 4dsp, re-upgrade IP, generate bit file, open new hardware target, program
-#2) start fpga with all DIP switches DOWN -- then move up
-#3) Remove added probe 7
-#4) WTF??
+1 Open original rtl tutorial design from 4dsp, re-upgrade IP, generate bit file, open new hardware target, program
+2 start fpga with all DIP switches DOWN -- then move up
+3 Remove added probe 7
+4 WTF??
